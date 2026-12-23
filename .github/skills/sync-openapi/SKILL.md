@@ -145,7 +145,7 @@ cd reference && npx --yes rdme openapi validate rest-api.json && cd ..
 grep -c "RAW_BODY" reference/rest-api.json || echo "0 ✅"
 
 # 4. External ref check (must be 0)
-grep -c '"./components/schemas' reference/rest-api.json || echo "0 ✅"
+grep -cF '"./components/schemas' reference/rest-api.json || echo "0 ✅"
 ```
 
 Fix any errors before opening the PR.
