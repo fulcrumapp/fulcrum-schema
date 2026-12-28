@@ -1,6 +1,6 @@
 {
   "name": "@fulcrumapp/fulcrum-schema",
-  "version": "3.11.1",
+  "version": "3.11.2",
   "description": "Table schemas for Fulcrum apps",
   "main": "./dist/fulcrum-schema.js",
   "types": "./dist/fulcrum-schema.d.ts",
